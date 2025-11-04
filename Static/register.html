@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VTel Internet</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1><a href="/">VTel</a></h1>
+    </header>
+    <main>
+        <h1>登録</h1>
+        <p>
+            希望するサブドメイン名を入力してください。使える文字は英文字小文字、数字、ハイフン(-)のみです。<br>
+            また、パスワードはすべてSHA-512を使用してハッシュ化されます。
+        </p>
+        <form action="/register/" method="post" enctype="application/x-www-form-urlencoded">
+            <table>
+                <tr>
+                    <td>
+                        <label for="subdomain">サブドメイン名: </label>
+                    </td>
+                    <td>
+                        <input type="text" id="subdomain" name="subdomain">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="password">パスワード: </label>
+                    </td>
+                    <td>
+                        <input type="password" id="password" name="password">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input type="submit" value="登録">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+</body>
+</html>

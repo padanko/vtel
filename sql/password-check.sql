@@ -1,0 +1,1 @@
+SELECT site_id, password, period FROM vtel_sites WHERE password = $1 AND site_id = $2

@@ -1,0 +1,11 @@
+baseurl: "http://localhost:8080"
+mainhost: "example.com"
+subdomain: ".example.com"
+address: "localhost"
+port_http: 8080
+port_vfup: 8081
+db_host: localhost
+db_port: 5432
+db_user: postgres
+db_pass: "1234"
+db_name: vtelinet

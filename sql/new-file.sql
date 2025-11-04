@@ -1,0 +1,1 @@
+INSERT INTO vtel_files (site_id, filename, body) VALUES ($1, $2, $3)

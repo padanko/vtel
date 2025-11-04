@@ -1,0 +1,34 @@
+header {
+    top: 0px;
+    background-color: #233d6d;
+    display: flex;
+    padding:20px;
+    margin: 0px;
+    align-content: center;
+    align-items: center;
+    justify-items: center;
+    color: white;
+}
+
+body {
+    margin:0;
+    padding:0;
+}
+
+header h1 {
+    font-size: 20px;
+    margin:0px;
+    padding:0px;
+    margin-left: 33px;
+    display: flex;
+}
+
+header h1 a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding-left: 10%;
+    padding-right: 10%;
+}

@@ -1,0 +1,1 @@
+DELETE FROM vtel_files WHERE site_id = $1 AND filename LIKE $2

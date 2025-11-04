@@ -1,0 +1,1 @@
+INSERT INTO vtel_sites (site_id, password, period) VALUES ($1, $2, $3)

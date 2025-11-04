@@ -1,0 +1,1 @@
+SELECT site_id, filename, body FROM vtel_files WHERE site_id = $1 AND filename = $2
